@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Portfolio | Hoàng Tiến Hiếu</title>
+<style>
+:root{--green:#176b52;--dark:#173b32;--mint:#eaf5ef;--ink:#24312d;--muted:#66756f;--paper:#fbfcfa;--line:#dce7e0;--gold:#d9a441}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Arial,sans-serif}
+header{background:linear-gradient(120deg,#123e32,#1b7658);color:white;padding:18px 24px;position:sticky;top:0;z-index:5}
+.nav{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.5px}.nav a{color:#e9fff4;text-decoration:none;margin-left:16px;font-size:14px}
+.hero{background:linear-gradient(120deg,#eaf5ef,#f8f7ed);padding:72px 24px}.wrap{max-width:1100px;margin:auto}.eyebrow{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.12;color:var(--dark);margin:14px 0}.hero p{max-width:760px;color:#52645c;font-size:18px}
+.pill,.tag{display:inline-block;border-radius:24px;padding:5px 11px;margin:4px 4px 0 0;font-size:12px}.pill{border:1px solid #b8d4c4;color:var(--green);background:#ffffffa8}.tag{background:var(--mint);color:var(--green)}
+section{padding:58px 24px}.section-head{margin-bottom:26px}.section-head h2{font-size:30px;color:var(--dark);margin:5px 0}.section-head p{color:var(--muted);margin:0;max-width:800px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:23px;box-shadow:0 8px 26px #1d49350a}.card h3{margin:5px 0 10px;color:var(--dark);font-size:20px}.card p{margin:8px 0}.num{font-weight:800;color:var(--gold);font-size:13px;letter-spacing:1px}.muted{color:var(--muted)}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.highlight{border-left:4px solid var(--green);padding:14px 18px;background:#f0f7f2;border-radius:0 12px 12px 0;margin:12px 0}
+.evidence{background:#fff9eb;border:1px dashed #d8b86d;padding:12px 15px;border-radius:10px;font-size:14px;margin-top:14px}
+.note{background:#edf5ff;border-left:4px solid #5893c9;padding:15px 18px;border-radius:0 12px 12px 0}
+ul,ol{padding-left:21px}li{margin:5px 0}.quote{font-size:19px;color:var(--dark);font-weight:600}
+footer{background:#123e32;color:#e7f3ed;padding:32px 24px;text-align:center}footer p{margin:5px}.small{font-size:13px;color:var(--muted)}
+@media(max-width:720px){.grid,.two{grid-template-columns:1fr}.hero{padding:48px 20px}section{padding:42px 20px}.nav a{margin:0 12px 0 0}}
+@media print{header{position:static}.card{break-inside:avoid}section{padding:30px 15px}}
+</style></head><body>
+<header><div class="nav"><div class="brand">MY DIGITAL PORTFOLIO</div><nav><a href="#gioithieu">Giới thiệu</a><a href="#duan">Dự án</a><a href="#tongket">Tổng kết</a></nav></div></header>
+<div class="hero" id="gioithieu"><div class="wrap">
+<div class="eyebrow">Hồ sơ học tập cá nhân · Digital Portfolio</div>
+<h1>Học tập, sáng tạo<br>và phát triển trong môi trường số</h1>
+<p>Portfolio tổng hợp quá trình học tập và sáu bài tập thành phần trong học phần <b>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</b>. Nội dung tập trung vào kỹ năng số, nghiên cứu học thuật, hợp tác trực tuyến và ứng dụng AI có trách nhiệm.</p>
+<span class="pill">Công nghệ số</span><span class="pill">Địa chất học</span><span class="pill">Trí tuệ nhân tạo</span><span class="pill">Nghiên cứu học thuật</span>
+</div></div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">01 · About me</div><h2>Giới thiệu bản thân</h2><p>Thông tin cá nhân và định hướng học tập của người thực hiện Portfolio.</p></div>
+<div class="two">
+<div class="card"><h3>Thông tin cá nhân</h3><p><b>Họ và tên:</b> Hoàng Tiến Hiếu</p><p><b>Lớp:</b> K71 Địa chất học</p><p><b>Ngành:</b> Địa chất học</p><p><b>Trường:</b> Đại học Khoa học Tự nhiên – Đại học Quốc gia Hà Nội (HUS)</p></div>
+<div class="card"><h3>Mục tiêu học tập</h3><p>Tôi mong muốn xây dựng nền tảng vững chắc về công nghệ số và biết vận dụng các công cụ AI vào học tập, nghiên cứu Địa chất học. Tôi hướng đến khả năng tìm kiếm, đánh giá thông tin khoa học, trình bày kết quả rõ ràng và sử dụng công nghệ một cách trung thực, có trách nhiệm.</p></div>
+</div></div></section>
+
+<section id="duan" style="background:#f2f7f3"><div class="wrap">
+<div class="section-head"><div class="eyebrow">02 · Projects</div><h2>Sáu bài tập thành phần</h2><p>Các nội dung dưới đây được cập nhật theo tài liệu bài tập đã cung cấp. Mỗi dự án nêu rõ nhiệm vụ, cách thực hiện, kết quả và minh chứng tương ứng.</p></div>
+<div class="grid">
+<article class="card"><div class="num">BÀI 01 · MỤC 1.4</div><h3>Thao tác cơ bản với tệp tin và thư mục</h3><span class="tag">File Explorer</span><span class="tag">Quản lý dữ liệu</span>
+<p><b>Mục tiêu:</b> Thực hành các thao tác cơ bản để tổ chức, lưu trữ và quản lý dữ liệu trên máy tính.</p>
+<p><b>Các thao tác đã thực hiện:</b></p><ol><li>Mở File Explorer và truy cập ổ đĩa.</li><li>Tạo thư mục mới và truy cập thư mục vừa tạo.</li><li>Tạo tệp văn bản, đổi tên tệp và tạo thư mục con.</li><li>Sao chép, di chuyển và xóa tệp tin.</li><li>Thực hành xóa vĩnh viễn và khôi phục tệp từ thùng rác.</li></ol>
+<p><b>Kết quả và kỹ năng:</b> Nắm được quy trình quản lý tệp và thư mục, biết sắp xếp dữ liệu theo cấu trúc, hỗ trợ việc lưu trữ tài liệu học tập có hệ thống.</p>
+<div class="evidence"><b>Minh chứng:</b> Tài liệu “Bài tập 1.4.1_26002625.docx”, gồm các bước thao tác từ trang 1 đến trang 2.</div></article>
+
+<article class="card"><div class="num">BÀI 02 · MỤC 2.4</div><h3>Tìm kiếm và đánh giá thông tin học thuật</h3><span class="tag">Google Scholar</span><span class="tag">Địa chất kinh tế</span>
+<p><b>Chủ đề:</b> Ứng dụng học máy trong dự báo tiềm năng khoáng sản (Mineral Prospectivity Mapping) trong Địa chất.</p>
+<p><b>Phạm vi và cách thực hiện:</b> Tìm kiếm tài liệu qua Google Scholar, tạp chí khoa học chuyên ngành, sách chuyên khảo và nguồn mở. Thu thập 10 tài liệu tham khảo, trong đó có hơn 5 bài báo khoa học.</p>
+<p><b>Tiêu chí đánh giá nguồn:</b> Tác giả/cơ quan xuất bản; phương pháp nghiên cứu; mức độ được trích dẫn; tính cập nhật. Các tài liệu được phân loại theo mức độ tin cậy, phần lớn được xếp hạng A trong bảng đánh giá.</p>
+<p><b>Kết quả:</b> Tổng hợp được xu hướng ứng dụng học máy, học sâu và khoa học dữ liệu trong khoanh vùng tiềm năng khoáng sản. Báo cáo có bảng đánh giá tài liệu và danh mục tham khảo theo Harvard.</p>
+<div class="evidence"><b>Minh chứng:</b> “Bài tập 2.4.2_26002625.docx”, 4 trang; gồm phạm vi tìm kiếm, bảng đánh giá 10 tài liệu và danh mục tài liệu tham khảo.</div></article>
+
+<article class="card"><div class="num">BÀI 03 · MỤC 3.4</div><h3>Viết Prompt hiệu quả cho các tác vụ học tập</h3><span class="tag">Copilot</span><span class="tag">Gemini</span><span class="tag">ChatGPT</span>
+<p><b>Mục tiêu:</b> Thử nghiệm cách cải thiện câu lệnh qua ba mức độ, từ yêu cầu cơ bản đến yêu cầu có bối cảnh và kỹ thuật cụ thể.</p>
+<p><b>Ba tác vụ đã thử nghiệm:</b></p><ol><li><b>Tóm tắt tài liệu học thuật:</b> Dùng Copilot với bài đọc về biến đổi khí hậu và sự thu nhỏ kích thước cơ thể chim; so sánh prompt ngắn, prompt nêu ý chính và prompt đóng vai phóng viên.</li><li><b>Giải thích khái niệm phức tạp:</b> Dùng Gemini để tìm hiểu Thuyết trò chơi tiến hóa (Evolutionary Game Theory); so sánh yêu cầu giải thích đơn giản, giải thích chi tiết và cách trình bày theo chuỗi bước logic.</li><li><b>Tạo câu hỏi ôn tập:</b> Dùng ChatGPT tạo khoảng 40 câu hỏi về phong hóa và sự hình thành đất; sau đó bổ sung tài liệu học tập và nhấn mạnh nhóm từ khóa về các nhân tố ảnh hưởng đến tốc độ, tính chất phong hóa.</li></ol>
+<p><b>Kết quả thử nghiệm:</b> Prompt có yêu cầu rõ ràng và bối cảnh cụ thể thường tạo kết quả sát mục tiêu hơn. Tài liệu đầu vào giúp nội dung bám sát chủ đề; kỹ thuật prompting giúp định hướng cách trình bày và mức độ chuyên sâu.</p>
+<div class="evidence"><b>Minh chứng:</b> “Bài tập 3.4.2_26002625.docx”, 21 trang; có prompt, phản hồi và nhận xét kết quả của cả ba tác vụ.</div></article>
+
+<article class="card"><div class="num">BÀI 04 · MỤC 4.4</div><h3>Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h3><span class="tag">Microsoft Word</span><span class="tag">Google Drive</span><span class="tag">Họp trực tuyến</span>
+<p><b>Mục tiêu:</b> Tổ chức nội dung cá nhân, chia sẻ tài liệu và phối hợp với các thành viên để hoàn thiện nội dung chung của dự án “Ứng dụng của AI và Công nghệ số: Khoa học tự nhiên – Kỹ thuật và Công nghệ”.</p>
+<p><b>Các tác vụ đã thực hiện:</b></p><ol><li>Chuẩn bị phần nội dung cá nhân về ứng dụng AI trong các lĩnh vực được phân công.</li><li>Tập hợp nội dung đã chuẩn bị với thành viên nhóm vào công cụ lưu trữ trực tuyến.</li><li>Thảo luận, tổng hợp và sàng lọc nội dung thông qua trao đổi trực tuyến.</li></ol>
+<p><b>Hiệu quả:</b> Công cụ giúp quản lý tài liệu, theo dõi tiến độ, cập nhật thay đổi và hỗ trợ thành viên trao đổi, thống nhất hướng triển khai.</p>
+<p><b>Thách thức và cách giải quyết:</b> Khi có bất đồng quan điểm, nhóm tổ chức họp trực tuyến để trao đổi và thống nhất. Khi nội dung bị dư thừa hoặc lạc đề, nhóm sàng lọc và giữ lại các ý chính, tiêu biểu.</p>
+<div class="evidence"><b>Minh chứng:</b> “Bài tập 4.4.3_26002625.docx”, 2 trang; gồm ảnh phần nội dung cá nhân, thư mục lưu trữ trên Drive và buổi trao đổi nhóm.</div></article>
+
+<article class="card"><div class="num">BÀI 05 · MỤC 5.4</div><h3>Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h3><span class="tag">ChatGPT</span><span class="tag">Infographic</span>
+<p><b>Sản phẩm:</b> Infographic “Những quy tắc bảo vệ môi trường nơi công cộng”.</p>
+<p><b>Quy trình thực hiện:</b></p><ol><li>Dùng ChatGPT tạo nội dung ngắn gọn cho infographic.</li><li>Dùng ChatGPT tạo hình minh họa cho các quy tắc.</li><li>Tiếp tục sử dụng AI hỗ trợ thiết kế và sắp xếp nội dung thành infographic hoàn chỉnh.</li></ol>
+<p><b>Nội dung chính của infographic:</b> Sáu quy tắc gồm bỏ rác đúng nơi quy định; hạn chế đồ nhựa dùng một lần; bảo vệ cây xanh và cảnh quan; giữ gìn trật tự, hạn chế tiếng ồn; bảo vệ nguồn nước và không khí; cùng nhau giữ gìn môi trường.</p>
+<p><b>Đánh giá:</b> Nội dung do AI tạo ra tương đối ngắn gọn, phù hợp infographic. Hình minh họa sinh động, sát yêu cầu; bản thiết kế cuối có bố cục dễ nhìn và truyền tải thông điệp rõ. Hạn chế ban đầu là thiết kế từ prompt đơn giản chưa đủ thu hút, cần tiếp tục điều chỉnh câu lệnh và bố cục.</p>
+<div class="evidence"><b>Minh chứng:</b> “Bài tập 5.4.2_26002625.docx”, 6 trang; có prompt tạo văn bản, hình ảnh, thiết kế, đánh giá và infographic cuối cùng ở trang 6.</div></article>
+
+<article class="card"><div class="num">BÀI 06 · MỤC 6.4</div><h3>Sử dụng AI có trách nhiệm trong học thuật và nghiên cứu</h3><span class="tag">Liêm chính học thuật</span><span class="tag">Kiểm chứng thông tin</span>
+<p><b>Tình huống vận dụng:</b> Sử dụng ChatGPT hỗ trợ xây dựng dàn ý và phát triển bài luận về sự mở rộng khu vực khai thác đá vôi tại huyện Thanh Liêm, tỉnh Hà Nam (cũ), hậu quả và phương hướng giải quyết.</p>
+<p><b>Các vấn đề đạo đức đã phân tích:</b></p><ul><li><b>Ranh giới hỗ trợ và gian lận:</b> AI có thể hỗ trợ tìm kiếm, giải thích, gợi ý; nhưng sao chép toàn bộ nội dung và nhận là sản phẩm hoàn toàn của mình là không trung thực.</li><li><b>Quyền sở hữu trí tuệ:</b> Cần kiểm chứng nguồn, trích dẫn đầy đủ và ghi nhận nội dung/tài liệu được sử dụng.</li><li><b>Ảnh hưởng đến năng lực học tập:</b> AI tiết kiệm thời gian nhưng lạm dụng có thể làm giảm tư duy phản biện, sáng tạo và khả năng giải quyết vấn đề độc lập.</li></ul>
+<p><b>Bộ nguyên tắc cá nhân:</b> Trung thực; minh bạch; chủ động; kiểm chứng; tôn trọng bản quyền; không phụ thuộc; có trách nhiệm với sản phẩm cuối cùng.</p>
+<p><b>Đánh giá:</b> AI là công cụ hỗ trợ, không thay thế vai trò nghiên cứu và quyết định của người học. Cần công khai việc sử dụng AI theo yêu cầu, đối chiếu số liệu với nguồn gốc và tự chịu trách nhiệm về nội dung nộp.</p>
+<div class="evidence"><b>Minh chứng:</b> Tài liệu “Bài tập 6.4.4_26002625.docx”, 12 trang; có quá trình tạo dàn ý, phát triển bài luận, phân tích đạo đức AI và bộ nguyên tắc cá nhân.</div></article>
+</div></div></section>
+
+<section id="tongket"><div class="wrap"><div class="section-head"><div class="eyebrow">03 · Reflection</div><h2>Tổng kết và tự đánh giá</h2><p>Nhìn lại kiến thức, kỹ năng và kinh nghiệm tích lũy qua sáu bài tập.</p></div>
+<div class="card">
+<p class="quote">“Công nghệ có giá trị nhất khi được sử dụng để mở rộng khả năng học hỏi, sáng tạo và giải quyết vấn đề của con người.”</p>
+<p>Qua sáu bài tập, tôi đã thực hành từ các kỹ năng số nền tảng như quản lý tệp tin đến những kỹ năng phục vụ học tập và nghiên cứu như tìm kiếm tài liệu khoa học, đánh giá nguồn, viết Prompt, hợp tác trực tuyến và sáng tạo nội dung bằng AI.</p>
+<p>Đặc biệt, bài tập tìm kiếm thông tin học thuật giúp tôi tiếp cận một chủ đề gắn với chuyên ngành Địa chất học là ứng dụng học máy trong dự báo tiềm năng khoáng sản. Bài tập viết Prompt cũng cho thấy chất lượng kết quả phụ thuộc nhiều vào cách xác định mục tiêu, cung cấp bối cảnh và lựa chọn yêu cầu phù hợp.</p>
+<div class="two"><div><h3>Kiến thức và kỹ năng đạt được</h3><ul><li>Quản lý và tổ chức dữ liệu số.</li><li>Tìm kiếm, chọn lọc và đánh giá tài liệu học thuật.</li><li>Thiết kế Prompt theo mục tiêu và ngữ cảnh.</li><li>Phối hợp, chia sẻ tài liệu và thảo luận trực tuyến.</li><li>Ứng dụng AI trong sáng tạo nội dung.</li><li>Nhận thức về liêm chính học thuật và bản quyền.</li></ul></div>
+<div><h3>Khó khăn và hướng cải thiện</h3><ul><li>Cần kiểm tra sâu hơn tính xác thực và mức độ cập nhật của tài liệu.</li><li>Cần cải thiện Prompt để kết quả chính xác, nhất quán hơn.</li><li>Cần chủ động lưu trữ minh chứng và ghi lại quá trình làm việc.</li><li>Cần kiểm tra kỹ số liệu, trích dẫn và bản quyền trước khi nộp sản phẩm.</li></ul></div></div>
+<p><b>Định hướng tiếp theo:</b> Tiếp tục ứng dụng công nghệ số và AI vào học tập Địa chất học, đặc biệt trong tìm kiếm tài liệu, xử lý thông tin và trình bày kết quả nghiên cứu; đồng thời duy trì tư duy phản biện, tính minh bạch và trách nhiệm học thuật.</p>
+</div>
+<div class="note" style="margin-top:18px"><b>Ghi chú về phạm vi Portfolio:</b> Portfolio này trình bày đúng sáu bài tập thành phần theo yêu cầu. Không bổ sung nội dung Bài 7A.</div>
+</div></section>
+
+<section style="background:#f2f7f3"><div class="wrap"><div class="section-head"><div class="eyebrow">04 · Submission checklist</div><h2>Kiểm tra trước khi nộp</h2><p>Danh sách rà soát cuối cùng để bảo đảm Portfolio có đủ sản phẩm và minh chứng.</p></div>
+<div class="card"><ul><li>Đã có thông tin cá nhân, lớp, ngành và trường.</li><li>Đã trình bày đủ sáu bài tập từ Bài 1 đến Bài 6.</li><li>Đã gắn đúng nội dung với từng tài liệu minh chứng.</li><li>Đã chèn ảnh/sản phẩm gốc hoặc liên kết đến từng tệp bài tập.</li><li>Đã kiểm tra tài liệu tham khảo, nguồn ảnh và nội dung AI hỗ trợ.</li><li>Đã kiểm tra quyền truy cập website và xuất bản PDF để lưu trữ/nộp bài.</li></ul></div></div></section>
+<footer><p><b>DIGITAL PORTFOLIO</b></p><p>Hoàng Tiến Hiếu · K71 Địa chất học</p><p class="small" style="color:#c8ddd3">Ngành Địa chất học · Đại học Khoa học Tự nhiên – ĐHQGHN (HUS)</p></footer>
+</body></html>
